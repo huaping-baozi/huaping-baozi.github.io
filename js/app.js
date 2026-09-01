@@ -8,9 +8,9 @@ const BRAND = {
   // 门店（下单时可选，传 storeName 给后端）
   stores: [
     { id: 'ouzhoujie', name: '欧洲街店', address: '鹰潭市月湖区四海东路22号附21-22号' },
-    { id: 'hengda', name: '恒大店', address: '鹰潭市月湖区恒大绿洲' }
+    { id: 'hengda', name: '恒大店', address: '鹰潭市信江新区恒大二期北门东侧' }
   ],
-  hours: '06:00 - 19:00'
+  hours: '06:00 - 12:00 下午休息 16:00 - 20:00'
 }
 
 // 配送费（与云函数 createWebOrder 保持一致，单位：元）

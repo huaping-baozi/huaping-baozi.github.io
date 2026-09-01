@@ -7,7 +7,8 @@ const BRAND = {
   phone: '18070013259',
   // 门店（下单时可选，传 storeName 给后端）
   stores: [
-    { id: 'ouzhoujie', name: '欧洲街店', address: '鹰潭市月湖区四海东路22号附21-22号' }
+    { id: 'ouzhoujie', name: '欧洲街店', address: '鹰潭市月湖区四海东路22号附21-22号' },
+    { id: 'hengda', name: '恒大店', address: '鹰潭市月湖区恒大绿洲' }
   ],
   hours: '06:00 - 19:00'
 }

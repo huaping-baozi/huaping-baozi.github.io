@@ -48,7 +48,6 @@ const FALLBACK_DATA = {
     { _id: 'p3', name: '芝麻包', price: 2, image: '', categoryId: 'c1', status: 1, desc: '香浓芝麻馅' },
     { _id: 'p4', name: '豆沙包', price: 2, image: '', categoryId: 'c1', status: 1, desc: '手工红豆沙' },
     { _id: 'p5', name: '肉沫酸豆角包', price: 2.5, image: '', categoryId: 'c1', status: 1, desc: '酸辣开胃' },
-    { _id: 'p6', name: '香菇青菜包', price: 2, image: '', categoryId: 'c1', status: 1, desc: '新鲜时蔬' },
     { _id: 'p7', name: '白馒头', price: 1, image: '', categoryId: 'c2', status: 1, desc: '松软白馒头' },
     { _id: 'p8', name: '红糖馒头', price: 2, image: '', categoryId: 'c2', status: 1, desc: '手工红糖' },
     { _id: 'p9', name: '花卷', price: 2, image: '', categoryId: 'c2', status: 1, desc: '葱花椒盐' },
